@@ -3,7 +3,7 @@ from django.shortcuts import render
 
 def home(request):
     context = {
-        "student_name": "Rəhimə Sadiqova",
+        "student_name": "Rahimə Sadiqova",
         "program": "İnformasiya texnologiyaları",
     }
     return render(request, "portal/home.html", context)
