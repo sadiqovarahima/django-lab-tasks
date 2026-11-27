@@ -1,0 +1,16 @@
+{% extends 'portal/base.html' %}
+
+{% block title %}Fənlər siyahısı{% endblock %}
+
+{% block content %}
+    <h1>Aktiv fənlər</h1>
+    {% if courses %}
+        <ul>
+            {% for course in courses %}
+                <li>{{ course.title }} — {{ course.credits }} kredit</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Hazırda aktiv fənn yoxdur.</p>
+    {% endif %}
+{% endblock %}

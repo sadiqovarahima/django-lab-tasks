@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Universitet Portalı{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'portal/style.css' %}">
+</head>
+<body>
+    <header>
+        <h2>Universitet Şablonlar Portalı</h2>
+        <nav>
+            <a href="{% url 'home' %}">Ana səhifə</a>
+            <a href="{% url 'courses' %}">Fənlər</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
